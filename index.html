@@ -518,7 +518,7 @@ h2{font-weight:600;letter-spacing:-.01em}
 
   /* ---------- RPC / feedback ---------- */
   // URL ของ Apps Script Web app (Deploy → Manage deployments → Web app URL ที่ลงท้ายด้วย /exec)
-  const API_URL = 'https://script.google.com/macros/s/PUT_DEPLOYMENT_ID_HERE/exec';
+  const API_URL = 'https://script.google.com/macros/s/AKfycbwWFod_kfFiiC0hOJvvyFsv4wp7OxksvR4UnifO9M3ENqTKpLY1Z9dFsn21fgg41VBx9g/exec';
   async function rpc(action, ...args) {
     if (/PUT_DEPLOYMENT_ID_HERE/.test(API_URL)) throw new Error('ยังไม่ได้ตั้งค่า API_URL ในไฟล์ index.html');
     let r;
